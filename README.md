@@ -17,3 +17,11 @@ Ce GitHub est le reflet de cette démarche : on y trouve des projets terminés, 
 - 🤖 Exploration de l'IA et des outils locaux
 - 🧩 Prototypes et expérimentations
 - 🔨 Conception, fabrication et projets personnels
+
+## Ma façon d'apprendre
+
+Je ne cherche pas seulement à utiliser des outils.
+
+J'essaie de comprendre leur fonctionnement, d'expérimenter différentes approches, puis de construire progressivement une compréhension cohérente à travers la pratique.
+
+Cette démarche m'amène souvent à créer mes propres outils, méthodes ou environnements de travail lorsque cela répond mieux à mes besoins.
