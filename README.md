@@ -1,1 +1,11 @@
-# .github
+# Bonjour, moi c'est aangee 👋
+
+Autodidacte depuis 2017, j'apprends principalement par la pratique et les projets concrets.
+
+Au fil des années, j'ai exploré différents domaines : maintenance technique, bricolage, fabrication, développement logiciel, Unity, développement web, et plus récemment les outils liés à l'intelligence artificielle.
+
+Je cherche avant tout à comprendre comment les choses fonctionnent. J'aime expérimenter, construire, remettre en question mes idées et développer progressivement des méthodes de travail qui me correspondent.
+
+Ce GitHub est le reflet de cette démarche : on y trouve des projets terminés, des prototypes, des expérimentations et parfois simplement des idées en cours de construction.
+
+> Je considère chaque projet comme une étape d'apprentissage plutôt qu'une finalité.
