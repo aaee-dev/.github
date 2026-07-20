@@ -9,3 +9,11 @@ Je cherche avant tout à comprendre comment les choses fonctionnent. J'aime exp�
 Ce GitHub est le reflet de cette démarche : on y trouve des projets terminés, des prototypes, des expérimentations et parfois simplement des idées en cours de construction.
 
 > Je considère chaque projet comme une étape d'apprentissage plutôt qu'une finalité.
+>
+> ## Ce que vous trouverez ici
+
+- 💻 Développement C# et Unity
+- 🌐 Expérimentations Web (JavaScript, HTML, CSS)
+- 🤖 Exploration de l'IA et des outils locaux
+- 🧩 Prototypes et expérimentations
+- 🔨 Conception, fabrication et projets personnels
